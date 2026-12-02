@@ -1,5 +1,5 @@
 import { Fragment, useEffect, useState } from "react";
-import { LEVEL_SIZE, MIXED_SIZE, PASS_SCORE, SPECIAL, SUBJECTS, ALL_SUBJECTS, chapterProgress, resolveRoute } from "./data/catalog.js";
+import { LEVEL_SIZE, MIXED_SIZE, PASS_SCORE, EXAMS, SUBJECTS, ALL_SUBJECTS, chapterProgress, resolveRoute } from "./data/catalog.js";
 import Game from "./components/Game.jsx";
 import Lesson from "./components/Lesson.jsx";
 import { LESSONS } from "./lessons/index.js";
@@ -103,15 +103,18 @@ function Home() {
 
       <section className="group">
         <h2 className="group-title">Paket ulangan</h2>
-        <Card
-          href={`#/${SPECIAL.id}`}
-          icon={SPECIAL.icon}
-          title={SPECIAL.title}
-          text={`${SPECIAL.blurb}.`}
-          meta={`${SPECIAL.chapters.length} materi · ${subjectStars(SPECIAL, s.bests)}`}
-          c={SPECIAL.c}
-          cd={SPECIAL.cd}
-        />
+        {EXAMS.map((x) => (
+          <Card
+            key={x.id}
+            href={`#/${x.id}`}
+            icon={x.icon}
+            title={x.title}
+            text={`${x.blurb}.`}
+            meta={`${x.chapters.length} materi · ${x.total} soal · ${subjectStars(x, s.bests)}`}
+            c={x.c}
+            cd={x.cd}
+          />
+        ))}
       </section>
 
       <p className="foot"><a href="#/privasi">Kebijakan privasi</a></p>
@@ -150,8 +153,8 @@ function SubjectPage({ subject }) {
         <Card
           href={`#/${subject.id}/semua`}
           icon="🎲"
-          title="Tantangan campuran"
-          text={`${MIXED_SIZE} soal acak dari semua bab.`}
+          title={subject.mixTitle ?? "Tantangan campuran"}
+          text={subject.mixText ?? `${MIXED_SIZE} soal acak dari semua bab.`}
           meta="Selalu terbuka"
           c="#FFD23F"
           cd="#E0A800"

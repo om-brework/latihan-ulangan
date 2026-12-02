@@ -1,0 +1,743 @@
+{
+ "id": "sas-en",
+ "title": "SAS Bahasa Inggris",
+ "chapters": [
+  {
+   "id": "sas-en-1",
+   "title": "Greetings (Salam)",
+   "hint": "Mengucapkan dan membalas salam sesuai waktu dan orangnya.",
+   "icon": "👋",
+   "questions": [
+    {
+     "t": "Pagi hari kamu bertemu guru. Apa salammu?",
+     "c": "☀️",
+     "o": [
+      "Good morning!",
+      "Good night!",
+      "Good afternoon!"
+     ],
+     "a": "Good morning!",
+     "e": "Pagi hari kita mengucapkan good morning, artinya selamat pagi.",
+     "g": "sas1-morning"
+    },
+    {
+     "t": "Siang hari kamu bertemu teman. Apa salammu?",
+     "c": "🌤️",
+     "o": [
+      "Good morning!",
+      "Good night!",
+      "Good afternoon!"
+     ],
+     "a": "Good afternoon!",
+     "e": "Siang hari kita mengucapkan good afternoon, artinya selamat siang."
+    },
+    {
+     "t": "Malam hari ibu mau tidur. Kamu berkata ...",
+     "c": "🌙",
+     "o": [
+      "Good morning, Mother!",
+      "Good afternoon, Mother!",
+      "Good night, Mother!"
+     ],
+     "a": "Good night, Mother!",
+     "e": "Malam hari sebelum tidur kita mengucapkan good night, artinya selamat malam.",
+     "g": "sas1-night"
+    },
+    {
+     "t": "Dengarkan temanmu menyapa. Apa balasanmu?",
+     "say": "Hello!",
+     "o": [
+      "Good night!",
+      "Hi!",
+      "Good bye!"
+     ],
+     "a": "Hi!",
+     "e": "Teman menyapa hello, kita balas hi atau hello. Artinya halo. Good bye untuk berpisah."
+    },
+    {
+     "t": "Pulang sekolah, kamu berpamitan pada guru. Kamu berkata ...",
+     "o": [
+      "Good bye, teacher!",
+      "Good morning, teacher!",
+      "Hello, teacher!"
+     ],
+     "a": "Good bye, teacher!",
+     "e": "Saat pulang atau berpisah kita mengucapkan good bye, artinya sampai jumpa.",
+     "g": "sas1-bye"
+    },
+    {
+     "t": "Pagi hari bu guru menyapa begini. Apa balasanmu?",
+     "say": "Good morning!",
+     "o": [
+      "Good morning, teacher!",
+      "Good night, teacher!",
+      "Good bye, teacher!"
+     ],
+     "a": "Good morning, teacher!",
+     "e": "Guru berkata good morning, kita balas good morning juga. Artinya selamat pagi.",
+     "g": "sas1-morning"
+    },
+    {
+     "t": "Bacalah. Kapan kita mengucapkan salam ini?",
+     "c": "🌙 Good night, Father!",
+     "o": [
+      "pagi hari, mau sekolah",
+      "siang hari, pulang sekolah",
+      "malam hari, mau tidur"
+     ],
+     "a": "malam hari, mau tidur",
+     "e": "Good night artinya selamat malam. Diucapkan malam hari saat mau tidur.",
+     "g": "sas1-night"
+    },
+    {
+     "t": "Dengarkan. Apa artinya?",
+     "say": "Good bye!",
+     "o": [
+      "selamat pagi",
+      "sampai jumpa",
+      "halo"
+     ],
+     "a": "sampai jumpa",
+     "e": "Good bye artinya sampai jumpa atau selamat tinggal. Diucapkan saat berpisah.",
+     "g": "sas1-bye"
+    }
+   ]
+  },
+  {
+   "id": "sas-en-2",
+   "title": "Numbers 1–10",
+   "hint": "Mengenal angka satu sampai sepuluh dalam bahasa Inggris.",
+   "icon": "🔢",
+   "questions": [
+    {
+     "t": "Angka berapa ini?",
+     "c": "seven",
+     "o": [
+      "9",
+      "7",
+      "1"
+     ],
+     "a": "7",
+     "e": "Seven artinya tujuh, angkanya 7."
+    },
+    {
+     "t": "Apa bahasa Inggrisnya?",
+     "c": "4",
+     "o": [
+      "four",
+      "five",
+      "nine"
+     ],
+     "a": "four",
+     "e": "Angka 4 dalam bahasa Inggris adalah four. Five adalah 5."
+    },
+    {
+     "t": "Hitung pensilnya. Ada berapa?",
+     "c": "✏️✏️✏️",
+     "o": [
+      "two",
+      "four",
+      "three"
+     ],
+     "a": "three",
+     "e": "Ada tiga pensil. Tiga dalam bahasa Inggris adalah three."
+    },
+    {
+     "t": "Hitung bukunya. Ada berapa?",
+     "c": "📕📕📕📕📕📕",
+     "o": [
+      "seven",
+      "five",
+      "six"
+     ],
+     "a": "six",
+     "e": "Ada enam buku. Enam dalam bahasa Inggris adalah six."
+    },
+    {
+     "t": "Dengarkan. Pilih angka yang benar.",
+     "say": "ten",
+     "o": [
+      "2",
+      "10",
+      "8"
+     ],
+     "a": "10",
+     "e": "Ten artinya sepuluh, angkanya 10. Two adalah 2, eight adalah 8."
+    },
+    {
+     "t": "Dengarkan angkanya. Pilih yang benar.",
+     "say": "eight",
+     "o": [
+      "8",
+      "3",
+      "6"
+     ],
+     "a": "8",
+     "e": "Eight artinya delapan, angkanya 8. Three adalah 3, six adalah 6."
+    },
+    {
+     "t": "Hitung krayonnya. Ada berapa?",
+     "c": "🖍️🖍️",
+     "o": [
+      "two",
+      "one",
+      "ten"
+     ],
+     "a": "two",
+     "e": "Ada dua krayon. Dua dalam bahasa Inggris adalah two."
+    },
+    {
+     "t": "Angka sesudah four adalah ...",
+     "c": "one, two, three, four, ...",
+     "o": [
+      "six",
+      "three",
+      "five"
+     ],
+     "a": "five",
+     "e": "Urutannya one, two, three, four, five. Sesudah four adalah five (5)."
+    }
+   ]
+  },
+  {
+   "id": "sas-en-3",
+   "title": "Introducing Myself",
+   "hint": "Menyebut nama, umur, laki-laki atau perempuan, dan bertanya.",
+   "icon": "🙋",
+   "questions": [
+    {
+     "t": "Temanmu bertanya begini. Apa jawabanmu?",
+     "c": "What's your name?",
+     "o": [
+      "I am six years old.",
+      "My name is Dina.",
+      "I am a girl."
+     ],
+     "a": "My name is Dina.",
+     "e": "What's your name artinya siapa namamu. Jawabnya: My name is ..., artinya namaku ...",
+     "g": "sas3-name"
+    },
+    {
+     "t": "Dengarkan pertanyaan bu guru. Apa jawabanmu?",
+     "say": "How old are you?",
+     "o": [
+      "My name is Beni.",
+      "I am six years old.",
+      "Good morning."
+     ],
+     "a": "I am six years old.",
+     "e": "How old are you artinya berapa umurmu. Jawabnya: I am six years old, artinya umurku enam tahun.",
+     "g": "sas3-age"
+    },
+    {
+     "t": "Lihat gambar. Anak ini berkata ...",
+     "c": "👦",
+     "o": [
+      "I am a boy.",
+      "I am a girl.",
+      "Good night."
+     ],
+     "a": "I am a boy.",
+     "e": "Gambar anak laki-laki. I am a boy artinya aku anak laki-laki.",
+     "g": "sas3-boy"
+    },
+    {
+     "t": "Lihat gambar. Anak ini berkata ...",
+     "c": "👧",
+     "o": [
+      "I am a boy.",
+      "Good bye.",
+      "I am a girl."
+     ],
+     "a": "I am a girl.",
+     "e": "Gambar anak perempuan. I am a girl artinya aku anak perempuan.",
+     "g": "sas3-girl"
+    },
+    {
+     "t": "Pilih pertanyaan yang tepat untuk jawaban ini.",
+     "c": "My name is Rani.",
+     "o": [
+      "How old are you?",
+      "Hello!",
+      "What's your name?"
+     ],
+     "a": "What's your name?",
+     "e": "My name is Rani menjawab pertanyaan What's your name, artinya siapa namamu.",
+     "g": "sas3-name"
+    },
+    {
+     "t": "Pilih pertanyaan yang tepat untuk jawaban ini.",
+     "c": "I am seven years old.",
+     "o": [
+      "What's your name?",
+      "How old are you?",
+      "Good night!"
+     ],
+     "a": "How old are you?",
+     "e": "I am seven years old menjawab How old are you, artinya berapa umurmu.",
+     "g": "sas3-age"
+    },
+    {
+     "t": "Bacalah. Berapa umur Andi?",
+     "c": "Hello! | My name is Andi. | I am seven years old.",
+     "o": [
+      "seven",
+      "six",
+      "ten"
+     ],
+     "a": "seven",
+     "e": "Andi berkata I am seven years old, artinya umurku tujuh tahun.",
+     "g": "sas3-age"
+    },
+    {
+     "t": "Bacalah. Lala adalah ...",
+     "c": "Hi! My name is Lala. | I am a girl. | I am six years old.",
+     "o": [
+      "anak perempuan",
+      "anak laki-laki",
+      "guru"
+     ],
+     "a": "anak perempuan",
+     "e": "Lala berkata I am a girl, artinya aku anak perempuan.",
+     "g": "sas3-girl"
+    },
+    {
+     "t": "Dengarkan. Siapa yang berbicara?",
+     "say": "My name is Budi. I am a boy.",
+     "o": [
+      "👧",
+      "👩",
+      "👦"
+     ],
+     "a": "👦",
+     "e": "Budi berkata I am a boy, artinya aku anak laki-laki. Gambarnya anak laki-laki.",
+     "g": "sas3-boy"
+    },
+    {
+     "t": "Lengkapi kalimat ini.",
+     "c": "I am six ... old.",
+     "o": [
+      "year",
+      "years",
+      "name"
+     ],
+     "a": "years",
+     "e": "Kalimat yang benar: I am six years old, artinya umurku enam tahun.",
+     "g": "sas3-age"
+    }
+   ]
+  },
+  {
+   "id": "sas-en-4",
+   "title": "Things in My Bag",
+   "hint": "Mengenal nama benda di dalam tas sekolah.",
+   "icon": "🎒",
+   "questions": [
+    {
+     "t": "Apa bahasa Inggrisnya?",
+     "c": "📕",
+     "o": [
+      "ruler",
+      "book",
+      "glue"
+     ],
+     "a": "book",
+     "e": "Gambar buku. Buku dalam bahasa Inggris adalah book.",
+     "g": "sas4-book"
+    },
+    {
+     "t": "Apa bahasa Inggrisnya?",
+     "c": "✏️",
+     "o": [
+      "pencil",
+      "eraser",
+      "sharpener"
+     ],
+     "a": "pencil",
+     "e": "Gambar pensil. Pensil dalam bahasa Inggris adalah pencil."
+    },
+    {
+     "t": "Apa bahasa Inggrisnya?",
+     "c": "📏",
+     "o": [
+      "notebook",
+      "book",
+      "ruler"
+     ],
+     "a": "ruler",
+     "e": "Gambar penggaris. Penggaris dalam bahasa Inggris adalah ruler."
+    },
+    {
+     "t": "Apa bahasa Inggrisnya?",
+     "c": "🖍️",
+     "o": [
+      "pencil case",
+      "glue",
+      "crayon"
+     ],
+     "a": "crayon",
+     "e": "Gambar krayon. Krayon dalam bahasa Inggris adalah crayon."
+    },
+    {
+     "t": "Apa arti kata ini?",
+     "c": "eraser",
+     "o": [
+      "rautan",
+      "penghapus",
+      "lem"
+     ],
+     "a": "penghapus",
+     "e": "Eraser artinya penghapus. Rautan adalah sharpener, lem adalah glue."
+    },
+    {
+     "t": "Apa arti kata ini?",
+     "c": "sharpener",
+     "o": [
+      "rautan",
+      "kotak pensil",
+      "buku tulis"
+     ],
+     "a": "rautan",
+     "e": "Sharpener artinya rautan, untuk meruncingkan pensil."
+    },
+    {
+     "t": "Apa bahasa Inggrisnya?",
+     "c": "kotak pensil",
+     "o": [
+      "pencil case",
+      "pencil",
+      "sharpener"
+     ],
+     "a": "pencil case",
+     "e": "Kotak pensil dalam bahasa Inggris adalah pencil case. Pencil artinya pensil."
+    },
+    {
+     "t": "Dengarkan. Apa artinya?",
+     "say": "glue",
+     "o": [
+      "penggaris",
+      "krayon",
+      "lem"
+     ],
+     "a": "lem",
+     "e": "Glue artinya lem, untuk menempel kertas."
+    },
+    {
+     "t": "Dengarkan. Pilih tulisan yang benar.",
+     "say": "notebook",
+     "o": [
+      "book",
+      "notebook",
+      "eraser"
+     ],
+     "a": "notebook",
+     "e": "Yang diucapkan notebook, artinya buku tulis. Book artinya buku."
+    },
+    {
+     "t": "Dengarkan. Pilih gambar yang cocok.",
+     "say": "book",
+     "o": [
+      "✏️",
+      "📕",
+      "📏"
+     ],
+     "a": "📕",
+     "e": "Book artinya buku. Gambarnya 📕.",
+     "g": "sas4-book"
+    }
+   ]
+  },
+  {
+   "id": "sas-en-5",
+   "title": "I Have …",
+   "hint": "Menyebut jumlah benda dengan kalimat I have.",
+   "icon": "🧮",
+   "questions": [
+    {
+     "t": "Apa arti kalimat ini?",
+     "c": "I have five notebooks.",
+     "o": [
+      "Aku punya lima buku tulis.",
+      "Aku punya empat buku tulis.",
+      "Aku punya lima pensil."
+     ],
+     "a": "Aku punya lima buku tulis.",
+     "e": "I have artinya aku punya. Five notebooks artinya lima buku tulis."
+    },
+    {
+     "t": "Lihat gambar. Kalimat yang benar adalah ...",
+     "c": "✏️✏️✏️",
+     "o": [
+      "I have two pencils.",
+      "I have three pencil.",
+      "I have three pencils."
+     ],
+     "a": "I have three pencils.",
+     "e": "Ada tiga pensil. Lebih dari satu ditambah s: three pencils."
+    },
+    {
+     "t": "Lihat gambar. Kalimat yang benar adalah ...",
+     "c": "📏",
+     "o": [
+      "I have one rulers.",
+      "I have two rulers.",
+      "I have one ruler."
+     ],
+     "a": "I have one ruler.",
+     "e": "Hanya satu penggaris, jadi one ruler, tanpa s."
+    },
+    {
+     "t": "Lengkapi kalimat ini.",
+     "c": "I have two ...",
+     "o": [
+      "eraser",
+      "erasers",
+      "an eraser"
+     ],
+     "a": "erasers",
+     "e": "Two artinya dua. Lebih dari satu ditambah s: two erasers."
+    },
+    {
+     "t": "Lengkapi kalimat ini.",
+     "c": "I have one ...",
+     "o": [
+      "pencil case",
+      "pencil cases",
+      "sharpeners"
+     ],
+     "a": "pencil case",
+     "e": "One artinya satu. Satu benda tanpa s: one pencil case."
+    },
+    {
+     "t": "Dengarkan. Pilih gambar yang cocok.",
+     "say": "I have four crayons.",
+     "o": [
+      "🖍️🖍️🖍️🖍️",
+      "🖍️🖍️",
+      "✏️✏️✏️✏️"
+     ],
+     "a": "🖍️🖍️🖍️🖍️",
+     "e": "Four crayons artinya empat krayon. Gambarnya empat krayon."
+    },
+    {
+     "t": "Lihat gambar. Lengkapi: I have six ...",
+     "c": "📕📕📕📕📕📕",
+     "o": [
+      "book",
+      "notebook",
+      "books"
+     ],
+     "a": "books",
+     "e": "Ada enam buku. Lebih dari satu ditambah s: six books."
+    },
+    {
+     "t": "Dengarkan. Apa artinya?",
+     "say": "I have two sharpeners.",
+     "o": [
+      "Aku punya dua penghapus.",
+      "Aku punya dua rautan.",
+      "Aku punya tiga rautan."
+     ],
+     "a": "Aku punya dua rautan.",
+     "e": "Two sharpeners artinya dua rautan. I have artinya aku punya."
+    }
+   ]
+  },
+  {
+   "id": "sas-en-6",
+   "title": "Colors",
+   "hint": "Mengenal nama warna dalam bahasa Inggris.",
+   "icon": "🎨",
+   "questions": [
+    {
+     "t": "Warna apa ini?",
+     "c": "🔴",
+     "o": [
+      "blue",
+      "red",
+      "brown"
+     ],
+     "a": "red",
+     "e": "Ini warna merah. Merah dalam bahasa Inggris adalah red.",
+     "g": "sas6-red"
+    },
+    {
+     "t": "Warna apa ini?",
+     "c": "🟡",
+     "o": [
+      "yellow",
+      "green",
+      "white"
+     ],
+     "a": "yellow",
+     "e": "Ini warna kuning. Kuning dalam bahasa Inggris adalah yellow."
+    },
+    {
+     "t": "Warna apa ini?",
+     "c": "🟣",
+     "o": [
+      "orange",
+      "black",
+      "purple"
+     ],
+     "a": "purple",
+     "e": "Ini warna ungu. Ungu dalam bahasa Inggris adalah purple."
+    },
+    {
+     "t": "Apa arti kata ini?",
+     "c": "brown",
+     "o": [
+      "hitam",
+      "ungu",
+      "cokelat"
+     ],
+     "a": "cokelat",
+     "e": "Brown artinya cokelat. Hitam adalah black, ungu adalah purple."
+    },
+    {
+     "t": "Apa bahasa Inggrisnya?",
+     "c": "hijau",
+     "o": [
+      "blue",
+      "green",
+      "yellow"
+     ],
+     "a": "green",
+     "e": "Hijau dalam bahasa Inggris adalah green. Blue artinya biru."
+    },
+    {
+     "t": "Dengarkan. Pilih warna yang cocok.",
+     "say": "orange",
+     "o": [
+      "🟠",
+      "⚫",
+      "🔵"
+     ],
+     "a": "🟠",
+     "e": "Orange artinya oranye atau jingga. Gambarnya 🟠."
+    },
+    {
+     "t": "Dengarkan. Apa artinya?",
+     "say": "white",
+     "o": [
+      "putih",
+      "hitam",
+      "merah"
+     ],
+     "a": "putih",
+     "e": "White artinya putih. Hitam adalah black, merah adalah red."
+    },
+    {
+     "t": "Apa arti kata ini?",
+     "c": "a red pencil",
+     "o": [
+      "pensil biru",
+      "buku merah",
+      "pensil merah"
+     ],
+     "a": "pensil merah",
+     "e": "Red artinya merah, pencil artinya pensil. A red pencil artinya pensil merah.",
+     "g": "sas6-red"
+    }
+   ]
+  },
+  {
+   "id": "sas-en-7",
+   "title": "Shapes",
+   "hint": "Mengenal nama bentuk dalam bahasa Inggris.",
+   "icon": "🔷",
+   "questions": [
+    {
+     "t": "Bentuk apa ini?",
+     "c": "🔺",
+     "o": [
+      "square",
+      "triangle",
+      "circle"
+     ],
+     "a": "triangle",
+     "e": "Ini segitiga. Segitiga dalam bahasa Inggris adalah triangle.",
+     "g": "sas7-triangle"
+    },
+    {
+     "t": "Bentuk apa ini?",
+     "c": "⭐",
+     "o": [
+      "oval",
+      "star",
+      "circle"
+     ],
+     "a": "star",
+     "e": "Ini bintang. Bintang dalam bahasa Inggris adalah star."
+    },
+    {
+     "t": "Bentuk apa ini?",
+     "c": "🟥",
+     "o": [
+      "square",
+      "triangle",
+      "star"
+     ],
+     "a": "square",
+     "e": "Ini persegi, sisinya sama panjang. Persegi dalam bahasa Inggris adalah square."
+    },
+    {
+     "t": "Bentuk apa ini?",
+     "c": "🔵",
+     "o": [
+      "star",
+      "triangle",
+      "circle"
+     ],
+     "a": "circle",
+     "e": "Ini lingkaran. Lingkaran dalam bahasa Inggris adalah circle."
+    },
+    {
+     "t": "Apa arti kata ini?",
+     "c": "rectangle",
+     "o": [
+      "segitiga",
+      "bintang",
+      "persegi panjang"
+     ],
+     "a": "persegi panjang",
+     "e": "Rectangle artinya persegi panjang. Segitiga adalah triangle."
+    },
+    {
+     "t": "Apa arti kata ini?",
+     "c": "oval",
+     "o": [
+      "persegi",
+      "lonjong",
+      "bintang"
+     ],
+     "a": "lonjong",
+     "e": "Oval artinya bentuk lonjong, seperti telur. Persegi adalah square."
+    },
+    {
+     "t": "Dengarkan. Apa artinya?",
+     "say": "semi circle",
+     "o": [
+      "setengah lingkaran",
+      "lingkaran",
+      "segitiga"
+     ],
+     "a": "setengah lingkaran",
+     "e": "Semi circle artinya setengah lingkaran. Circle artinya lingkaran."
+    },
+    {
+     "t": "Dengarkan. Pilih bentuk yang cocok.",
+     "say": "triangle",
+     "o": [
+      "🔺",
+      "⭐",
+      "🟥"
+     ],
+     "a": "🔺",
+     "e": "Triangle artinya segitiga. Gambarnya 🔺.",
+     "g": "sas7-triangle"
+    }
+   ]
+  }
+ ]
+}

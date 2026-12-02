@@ -1,0 +1,674 @@
+{
+  "id": "sas-pjok",
+  "title": "SAS PJOK",
+  "chapters": [
+    {
+      "id": "pjok-a",
+      "title": "Berjalan, Berlari, dan Melompat",
+      "hint": "Cara berjalan, berlari, dan melompat yang benar.",
+      "icon": "🏃",
+      "questions": [
+        {
+          "t": "Saat kita berjalan, tubuh kita …",
+          "c": "🚶",
+          "o": [
+            "berpindah tempat",
+            "diam di tempat",
+            "berputar di tempat"
+          ],
+          "a": "berpindah tempat",
+          "g": "i1",
+          "e": "Berjalan membuat kita pindah dari satu tempat ke tempat lain, misalnya dari kelas ke kantin."
+        },
+        {
+          "t": "Saat berjalan, kaki kanan melangkah. Langkah berikutnya memakai kaki …",
+          "c": "🚶",
+          "a": "kiri",
+          "wide": true,
+          "g": "i2",
+          "e": "Saat berjalan, kaki kanan dan kaki kiri melangkah bergantian. Setelah kaki kanan, giliran kaki kiri."
+        },
+        {
+          "t": "Saat berjalan, kaki kiri dan kaki kanan melangkah secara …",
+          "o": [
+            "bergantian",
+            "bersamaan",
+            "mundur"
+          ],
+          "a": "bergantian",
+          "g": "i2",
+          "e": "Kita berjalan dengan melangkahkan kaki kiri dan kanan bergantian, satu demi satu."
+        },
+        {
+          "t": "Anggota tubuh utama yang kita gunakan untuk berjalan adalah …",
+          "o": [
+            "telinga",
+            "hidung",
+            "kaki"
+          ],
+          "a": "kaki",
+          "g": "i3",
+          "e": "Kaki dipakai untuk melangkah. Tanpa melangkahkan kaki, kita tidak bisa berjalan."
+        },
+        {
+          "t": "Saat berjalan, kaki melangkah. Kedua tangan ikut …",
+          "o": [
+            "diangkat ke atas",
+            "menutup telinga",
+            "berayun pelan"
+          ],
+          "a": "berayun pelan",
+          "g": "i3",
+          "e": "Saat berjalan, tangan ikut berayun pelan ke depan dan ke belakang agar langkah kita seimbang."
+        },
+        {
+          "t": "Sikap tubuh yang benar saat berjalan adalah …",
+          "o": [
+            "badan membungkuk",
+            "badan tegak",
+            "badan miring"
+          ],
+          "a": "badan tegak",
+          "g": "i9",
+          "e": "Badan yang tegak membuat kita berjalan dengan nyaman dan tidak cepat pegal."
+        },
+        {
+          "t": "Raka berjalan sambil membungkuk. Sebaiknya badan Raka …",
+          "c": "🚶",
+          "o": [
+            "jongkok",
+            "miring ke samping",
+            "tegak"
+          ],
+          "a": "tegak",
+          "g": "i9",
+          "e": "Saat berjalan, badan sebaiknya tegak. Membungkuk membuat punggung pegal dan mudah menabrak."
+        },
+        {
+          "t": "Mana gerak yang lebih cepat?",
+          "o": [
+            "Berjalan",
+            "Berlari",
+            "Sama cepatnya"
+          ],
+          "a": "Berlari",
+          "g": "i12",
+          "e": "Berlari lebih cepat daripada berjalan karena langkah kaki berlari lebih cepat dan lebih lebar."
+        },
+        {
+          "t": "Andi berlari dan Beni berjalan menuju pohon. Siapa yang sampai lebih dulu?",
+          "c": "🌳",
+          "o": [
+            "Beni",
+            "Andi",
+            "Sampai bersamaan"
+          ],
+          "a": "Andi",
+          "g": "i12",
+          "e": "Andi berlari, sedangkan Beni berjalan. Berlari lebih cepat, jadi Andi sampai lebih dulu."
+        },
+        {
+          "t": "Saat berlari, kedua tangan …",
+          "c": "🏃",
+          "o": [
+            "diam lurus di samping badan",
+            "diangkat terus ke atas",
+            "diayun ke depan dan ke belakang"
+          ],
+          "a": "diayun ke depan dan ke belakang",
+          "g": "i13",
+          "e": "Tangan yang diayun ke depan dan ke belakang membantu kita berlari lebih cepat dan seimbang."
+        },
+        {
+          "t": "Siti berlari dengan tangan kaku di samping badan. Sebaiknya tangan Siti …",
+          "o": [
+            "diayunkan",
+            "dilipat di dada",
+            "diletakkan di kepala"
+          ],
+          "a": "diayunkan",
+          "g": "i13",
+          "e": "Saat berlari, tangan diayunkan bergantian dengan kaki. Ini membantu Siti berlari lebih cepat."
+        },
+        {
+          "t": "Saat berjalan, pandangan mata kita sebaiknya ke arah …",
+          "c": "👀",
+          "o": [
+            "depan",
+            "belakang",
+            "langit"
+          ],
+          "a": "depan",
+          "g": "i15",
+          "e": "Mata melihat ke depan agar kita tahu jalan yang akan dilewati dan tidak menabrak."
+        },
+        {
+          "t": "Mengapa saat berjalan mata harus melihat ke depan?",
+          "o": [
+            "Agar tidak menabrak",
+            "Agar cepat lelah",
+            "Agar bisa sambil tidur"
+          ],
+          "a": "Agar tidak menabrak",
+          "g": "i15",
+          "e": "Dengan melihat ke depan, kita bisa melihat orang atau benda di jalan sehingga tidak menabrak."
+        },
+        {
+          "t": "Gerak lokomotor adalah gerak yang …",
+          "o": [
+            "berpindah tempat",
+            "tidak berpindah tempat",
+            "hanya memakai jari"
+          ],
+          "a": "berpindah tempat",
+          "g": "i16",
+          "e": "Gerak lokomotor membuat tubuh berpindah tempat, contohnya berjalan, berlari, dan melompat."
+        },
+        {
+          "t": "Mana yang termasuk gerak lokomotor?",
+          "o": [
+            "Menoleh",
+            "Membungkuk",
+            "Berjalan"
+          ],
+          "a": "Berjalan",
+          "g": "i16",
+          "e": "Berjalan membuat kita berpindah tempat, jadi termasuk gerak lokomotor. Menoleh dan membungkuk tidak berpindah."
+        },
+        {
+          "t": "Saat melompat, kita menolak tanah dengan …",
+          "c": "🐸",
+          "o": [
+            "kaki",
+            "kepala",
+            "siku"
+          ],
+          "a": "kaki",
+          "g": "i18",
+          "e": "Untuk melompat, kaki menolak tanah dengan kuat sehingga tubuh terangkat ke atas."
+        },
+        {
+          "t": "Saat melompat, kedua tangan membantu dengan cara …",
+          "o": [
+            "diayun ke atas",
+            "dimasukkan ke saku",
+            "menutup mata"
+          ],
+          "a": "diayun ke atas",
+          "g": "i18",
+          "e": "Ayunan tangan ke atas membantu tubuh terangkat lebih tinggi saat melompat."
+        },
+        {
+          "t": "Berjalan dan berlari termasuk gerak …",
+          "a": "lokomotor",
+          "wide": true,
+          "g": "i21",
+          "e": "Berjalan dan berlari membuat tubuh berpindah tempat. Gerak berpindah tempat disebut gerak lokomotor."
+        }
+      ]
+    },
+    {
+      "id": "pjok-b",
+      "title": "Melempar dan Menangkap Bola",
+      "hint": "Melempar dan menangkap bola dengan mata dan tangan.",
+      "icon": "⚽",
+      "questions": [
+        {
+          "t": "Dani melempar bola kepada Putu. Anggota tubuh yang Dani gunakan adalah …",
+          "o": [
+            "lutut",
+            "kepala",
+            "tangan"
+          ],
+          "a": "tangan",
+          "g": "i5",
+          "e": "Melempar bola dilakukan dengan tangan. Bola dipegang lalu didorong atau diayun ke arah teman."
+        },
+        {
+          "t": "Saat melempar bola, lengan diayun dari …",
+          "o": [
+            "belakang ke depan",
+            "depan ke belakang",
+            "atas ke kaki"
+          ],
+          "a": "belakang ke depan",
+          "g": "i5",
+          "e": "Lengan ditarik ke belakang dulu, lalu diayun ke depan agar bola meluncur ke arah teman."
+        },
+        {
+          "t": "Saat menangkap bola, mata melihat ke arah …",
+          "c": "👀",
+          "o": [
+            "langit",
+            "sepatu",
+            "bola"
+          ],
+          "a": "bola",
+          "g": "i6",
+          "e": "Mata melihat bola agar kita tahu ke mana bola datang dan bisa menangkapnya."
+        },
+        {
+          "t": "Wulan menoleh ke samping saat bola datang. Sebaiknya mata Wulan melihat …",
+          "o": [
+            "ke tanah",
+            "ke arah bola",
+            "ke penonton"
+          ],
+          "a": "ke arah bola",
+          "g": "i6",
+          "e": "Jika mata tidak melihat bola, bola bisa lewat atau mengenai badan. Jadi mata harus melihat bola."
+        },
+        {
+          "t": "Agar bola dapat ditangkap, mata terus melihat …",
+          "pre": "ke arah",
+          "a": "bola",
+          "wide": true,
+          "g": "i6",
+          "e": "Dengan terus melihat bola, kita tahu kapan bola sampai sehingga tangan siap menangkapnya."
+        },
+        {
+          "t": "Cara menangkap bola besar yang benar adalah memakai …",
+          "o": [
+            "satu jari",
+            "kedua tangan",
+            "kedua kaki"
+          ],
+          "a": "kedua tangan",
+          "g": "i7",
+          "e": "Bola besar ditangkap dengan kedua tangan agar terpegang kuat dan tidak jatuh."
+        },
+        {
+          "t": "Mengapa bola ditangkap dengan dua tangan?",
+          "o": [
+            "Agar tangan kotor",
+            "Agar bola pecah",
+            "Agar bola tidak lepas"
+          ],
+          "a": "Agar bola tidak lepas",
+          "g": "i7",
+          "e": "Dua tangan memegang bola lebih kuat daripada satu tangan, jadi bola tidak mudah lepas."
+        },
+        {
+          "t": "Bola datang dari depan. Kedua tangan disiapkan …",
+          "o": [
+            "di dalam saku",
+            "terbuka di depan dada",
+            "di belakang badan"
+          ],
+          "a": "terbuka di depan dada",
+          "g": "i7",
+          "e": "Kedua tangan dibuka di depan dada agar siap menangkap bola yang datang."
+        },
+        {
+          "t": "Sebelum melempar bola kepada teman, mata melihat ke arah …",
+          "c": "⚽",
+          "o": [
+            "langit",
+            "teman yang dituju",
+            "sepatu sendiri"
+          ],
+          "a": "teman yang dituju",
+          "g": "i8",
+          "e": "Kita melihat teman lebih dulu agar lemparan bola tepat sampai kepadanya."
+        },
+        {
+          "t": "Agus akan melempar bola kepada Made. Apa yang Agus lakukan lebih dulu?",
+          "o": [
+            "Melihat ke arah Made",
+            "Menutup mata",
+            "Membelakangi Made"
+          ],
+          "a": "Melihat ke arah Made",
+          "g": "i8",
+          "e": "Agus perlu melihat Made dulu supaya tahu arah lemparan dan bola sampai kepada Made."
+        },
+        {
+          "t": "Kita melempar bola dengan menggunakan …",
+          "c": "⚽",
+          "a": "tangan",
+          "wide": true,
+          "g": "i23",
+          "e": "Bola dipegang dan dilempar dengan tangan. Karena itu, tangan adalah anggota tubuh untuk melempar."
+        },
+        {
+          "t": "Menendang bola memakai kaki, sedangkan melempar bola memakai …",
+          "a": "tangan",
+          "wide": true,
+          "g": "i23",
+          "e": "Menendang memakai kaki, tetapi melempar memakai tangan untuk memegang dan mengayunkan bola."
+        }
+      ]
+    },
+    {
+      "id": "pjok-c",
+      "title": "Bertumpu dan Keseimbangan",
+      "hint": "Berdiri satu kaki dan menjaga tubuh supaya tidak jatuh.",
+      "icon": "🤸",
+      "questions": [
+        {
+          "t": "Berdiri dengan satu kaki termasuk gerak …",
+          "c": "🧍",
+          "o": [
+            "berlari",
+            "bertumpu",
+            "melempar"
+          ],
+          "a": "bertumpu",
+          "g": "i10",
+          "e": "Saat berdiri satu kaki, berat tubuh ditopang oleh satu kaki. Gerak ini disebut bertumpu."
+        },
+        {
+          "t": "Nia berdiri satu kaki seperti burung bangau. Tubuh Nia bertumpu pada …",
+          "o": [
+            "dua tangan",
+            "satu kaki",
+            "kepala"
+          ],
+          "a": "satu kaki",
+          "g": "i10",
+          "e": "Nia hanya menapak dengan satu kaki, jadi seluruh tubuhnya bertumpu pada satu kaki itu."
+        },
+        {
+          "t": "Mana contoh gerak bertumpu?",
+          "o": [
+            "Berdiri satu kaki",
+            "Berlari ke pohon",
+            "Berjalan ke kelas"
+          ],
+          "a": "Berdiri satu kaki",
+          "g": "i10",
+          "e": "Berdiri satu kaki adalah gerak bertumpu karena tubuh ditopang satu kaki tanpa berpindah tempat."
+        },
+        {
+          "t": "Agar tidak mudah jatuh saat berdiri satu kaki, kita menjaga …",
+          "c": "🧍",
+          "o": [
+            "kecepatan",
+            "suara",
+            "keseimbangan"
+          ],
+          "a": "keseimbangan",
+          "g": "i11",
+          "e": "Keseimbangan membuat tubuh tetap tegak dan tidak goyah, jadi kita tidak mudah jatuh."
+        },
+        {
+          "t": "Saat berdiri satu kaki, kedua tangan direntangkan agar …",
+          "o": [
+            "tubuh tetap seimbang",
+            "tubuh cepat lelah",
+            "tubuh bisa terbang"
+          ],
+          "a": "tubuh tetap seimbang",
+          "g": "i11",
+          "e": "Tangan yang direntangkan ke samping membantu tubuh tetap seimbang sehingga tidak jatuh."
+        },
+        {
+          "t": "Berdiri satu kaki tanpa terjatuh melatih …",
+          "a": "keseimbangan",
+          "wide": true,
+          "g": "i11",
+          "e": "Saat berdiri satu kaki, kita berusaha agar tidak jatuh. Latihan ini melatih keseimbangan tubuh."
+        },
+        {
+          "t": "Mana gerak yang membuat kita berpindah tempat?",
+          "o": [
+            "Berdiri satu kaki",
+            "Duduk bersila",
+            "Berjalan"
+          ],
+          "a": "Berjalan",
+          "g": "i1",
+          "e": "Berjalan membuat kita pindah tempat. Berdiri satu kaki dan duduk bersila tetap di tempat."
+        },
+        {
+          "t": "Berdiri satu kaki tidak berpindah tempat. Berjalan dan berlari termasuk gerak …",
+          "a": "lokomotor",
+          "wide": true,
+          "g": "i21",
+          "e": "Berjalan dan berlari membuat tubuh berpindah tempat, jadi termasuk gerak lokomotor."
+        }
+      ]
+    },
+    {
+      "id": "pjok-d",
+      "title": "Pemanasan dan Tubuh Sehat",
+      "hint": "Pemanasan sebelum olahraga dan kebiasaan hidup sehat.",
+      "icon": "💪",
+      "questions": [
+        {
+          "t": "Sebelum berlari, kita sebaiknya melakukan …",
+          "c": "🏃",
+          "o": [
+            "tidur siang",
+            "pemanasan",
+            "makan banyak"
+          ],
+          "a": "pemanasan",
+          "g": "i14",
+          "e": "Pemanasan membuat otot siap bergerak sehingga kita tidak mudah cedera saat berlari."
+        },
+        {
+          "t": "Mengapa kita melakukan pemanasan sebelum berolahraga?",
+          "o": [
+            "Agar tidak cedera",
+            "Agar cepat lapar",
+            "Agar mengantuk"
+          ],
+          "a": "Agar tidak cedera",
+          "g": "i14",
+          "e": "Pemanasan membuat tubuh hangat dan otot lentur, jadi tubuh tidak mudah cedera."
+        },
+        {
+          "t": "Setelah berlari keliling lapangan, tubuh kita biasanya …",
+          "o": [
+            "menggigil",
+            "berkeringat",
+            "mengantuk"
+          ],
+          "a": "berkeringat",
+          "g": "i19",
+          "e": "Setelah banyak bergerak, tubuh menjadi panas dan mengeluarkan keringat."
+        },
+        {
+          "t": "Setelah berolahraga, napas kita menjadi …",
+          "o": [
+            "lebih cepat",
+            "berhenti",
+            "lebih pelan"
+          ],
+          "a": "lebih cepat",
+          "g": "i19",
+          "e": "Saat berolahraga, tubuh butuh lebih banyak udara. Karena itu, napas kita menjadi lebih cepat."
+        },
+        {
+          "t": "Mana kebiasaan baik untuk menjaga kesehatan?",
+          "o": [
+            "Jajan sembarangan",
+            "Tidur larut malam",
+            "Mencuci tangan sebelum makan"
+          ],
+          "a": "Mencuci tangan sebelum makan",
+          "g": "i20",
+          "e": "Mencuci tangan sebelum makan membuang kuman, jadi kita tidak mudah sakit perut."
+        },
+        {
+          "t": "Rina suka menonton TV sampai larut malam. Kebiasaan yang sehat adalah …",
+          "o": [
+            "menonton sampai pagi",
+            "tidur cukup dan tepat waktu",
+            "bermain gawai di kasur"
+          ],
+          "a": "tidur cukup dan tepat waktu",
+          "g": "i20",
+          "e": "Tidur cukup dan tepat waktu membuat tubuh segar keesokan harinya. Begadang membuat tubuh lelah."
+        },
+        {
+          "t": "Gerakan ringan sebelum berolahraga agar tubuh siap disebut …",
+          "a": "pemanasan",
+          "wide": true,
+          "g": "i22",
+          "e": "Sebelum berolahraga, kita melakukan gerakan ringan agar tubuh hangat. Kegiatan ini disebut pemanasan."
+        },
+        {
+          "t": "Pak guru mengajak kami bergerak ringan sebelum bermain bola. Kegiatan itu disebut …",
+          "a": "pemanasan",
+          "wide": true,
+          "g": "i22",
+          "e": "Bergerak ringan sebelum bermain disebut pemanasan. Pemanasan membuat tubuh siap dan tidak mudah cedera."
+        },
+        {
+          "t": "Minuman terbaik setelah berolahraga adalah …",
+          "c": "💧",
+          "pre": "air",
+          "a": "putih",
+          "wide": true,
+          "g": "i24",
+          "e": "Setelah berolahraga, tubuh banyak berkeringat. Air putih menggantikan cairan tubuh yang hilang."
+        },
+        {
+          "t": "Setelah berolahraga dan berkeringat, sebaiknya kita minum …",
+          "o": [
+            "minuman bersoda",
+            "air putih",
+            "kopi"
+          ],
+          "a": "air putih",
+          "g": "i24",
+          "e": "Air putih paling baik untuk mengganti keringat. Minuman bersoda dan kopi tidak baik untuk anak."
+        },
+        {
+          "t": "Agar tubuh tetap sehat, kita makan … dan buah setiap hari.",
+          "a": "sayur",
+          "wide": true,
+          "g": "i25",
+          "e": "Sayur dan buah mengandung vitamin yang membuat tubuh kuat dan tidak mudah sakit."
+        },
+        {
+          "t": "Agar tubuh bersih dan sehat, kita … dua kali sehari memakai sabun.",
+          "a": "mandi",
+          "wide": true,
+          "g": "i25",
+          "e": "Mandi dua kali sehari dengan sabun membersihkan kotoran dan kuman dari tubuh kita."
+        }
+      ]
+    },
+    {
+      "id": "pjok-e",
+      "title": "Tertib dan Sportif",
+      "hint": "Berbaris tertib dan bermain jujur bersama teman.",
+      "icon": "🤝",
+      "questions": [
+        {
+          "t": "Saat berjalan menuju lapangan, kita sebaiknya …",
+          "o": [
+            "berlari saling dorong",
+            "berteriak-teriak",
+            "berbaris dengan tertib"
+          ],
+          "a": "berbaris dengan tertib",
+          "g": "i4",
+          "e": "Berbaris tertib membuat semua anak sampai di lapangan dengan aman tanpa terjatuh."
+        },
+        {
+          "t": "Saat kelas berjalan ke lapangan, Beni menyerobot barisan. Sikap Beni …",
+          "o": [
+            "sudah benar",
+            "sangat sopan",
+            "tidak tertib"
+          ],
+          "a": "tidak tertib",
+          "g": "i4",
+          "e": "Menyerobot barisan tidak tertib dan bisa membuat teman terdorong. Kita harus antre dengan sabar."
+        },
+        {
+          "t": "Saat berbaris ke lapangan, kita berjalan …",
+          "o": [
+            "sambil mendorong teman",
+            "satu per satu tanpa mendorong",
+            "sambil bercanda keras"
+          ],
+          "a": "satu per satu tanpa mendorong",
+          "g": "i4",
+          "e": "Berjalan satu per satu tanpa mendorong membuat barisan rapi dan tidak ada yang jatuh."
+        },
+        {
+          "t": "Mengapa kita harus tertib saat berjalan ke lapangan?",
+          "o": [
+            "Agar tidak bertabrakan",
+            "Agar bisa menyerobot",
+            "Agar cepat menang"
+          ],
+          "a": "Agar tidak bertabrakan",
+          "g": "i4",
+          "e": "Jika berjalan tertib, kita tidak saling bertabrakan atau terjatuh. Semua anak menjadi aman."
+        },
+        {
+          "t": "Pelajaran olahraga akan dimulai. Apa yang kamu lakukan?",
+          "o": [
+            "Berlari sendiri ke lapangan",
+            "Berbaris menunggu aba-aba guru",
+            "Bersembunyi di kelas"
+          ],
+          "a": "Berbaris menunggu aba-aba guru",
+          "g": "i4",
+          "e": "Kita berbaris dan menunggu aba-aba guru agar semua anak berangkat bersama dengan tertib."
+        },
+        {
+          "t": "Timmu kalah dalam lomba lari. Sikap yang baik adalah …",
+          "o": [
+            "marah dan menangis keras",
+            "menuduh lawan curang",
+            "memberi selamat kepada pemenang"
+          ],
+          "a": "memberi selamat kepada pemenang",
+          "g": "i17",
+          "e": "Memberi selamat kepada pemenang adalah sikap sportif. Kita menerima kalah dengan hati lapang."
+        },
+        {
+          "t": "Saat bermain kejar-kejaran, Kadek sengaja mendorong teman. Sikap Kadek …",
+          "o": [
+            "sportif",
+            "terpuji",
+            "tidak sportif"
+          ],
+          "a": "tidak sportif",
+          "g": "i17",
+          "e": "Sengaja mendorong teman itu curang dan berbahaya. Sikap seperti itu tidak sportif."
+        },
+        {
+          "t": "Sikap sportif saat bermain bersama teman adalah …",
+          "o": [
+            "mematuhi aturan permainan",
+            "berbuat curang",
+            "mengejek lawan"
+          ],
+          "a": "mematuhi aturan permainan",
+          "g": "i17",
+          "e": "Anak yang sportif bermain jujur dan mematuhi aturan, baik saat menang maupun kalah."
+        },
+        {
+          "t": "Timmu menang lomba. Apa yang sebaiknya kamu lakukan?",
+          "o": [
+            "Menertawakan tim yang kalah",
+            "Menyombongkan diri",
+            "Bersalaman dengan tim lawan"
+          ],
+          "a": "Bersalaman dengan tim lawan",
+          "g": "i17",
+          "e": "Pemenang yang sportif tidak sombong. Bersalaman dengan lawan menunjukkan kita tetap berteman."
+        },
+        {
+          "t": "Ayu terjatuh saat lomba lari. Sikap baik temannya adalah …",
+          "o": [
+            "menertawakan Ayu",
+            "membantu Ayu berdiri",
+            "meninggalkan Ayu"
+          ],
+          "a": "membantu Ayu berdiri",
+          "g": "i17",
+          "e": "Teman yang baik menolong temannya yang jatuh. Lomba boleh kalah, tetapi persahabatan tetap utama."
+        }
+      ]
+    }
+  ]
+}

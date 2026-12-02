@@ -13,6 +13,11 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith(".json"))) {
   errors.push(...r.errors);
 }
 
+// 1a. Paket SAS (JSON): wajib punya penjelasan
+const examDir = new URL("../src/data/ujian/", import.meta.url);
+for (const f of readdirSync(examDir).filter((f) => f.endsWith(".json"))) {
+  errors.push(...validateSubject(JSON.parse(readFileSync(new URL(f, examDir), "utf8")), 8, true).errors);
+}
 // 1b. Bank pengembangan (JSON): wajib punya penjelasan
 const devDir = new URL("../src/data/pengembangan/", import.meta.url);
 for (const f of readdirSync(devDir).filter((f) => f.endsWith(".json"))) {
@@ -72,7 +77,7 @@ for (const s of ALL_SUBJECTS) {
   }
   for (let i = 0; i < 50; i++) {
     const mix = drawMixed(s);
-    if (mix.questions.length !== MIXED_SIZE) errors.push(`${s.id}: tantangan campuran berisi ${mix.questions.length} soal`);
+    if (mix.questions.length !== (s.mixSize ?? MIXED_SIZE)) errors.push(`${s.id}: tantangan campuran berisi ${mix.questions.length} soal`);
   }
   console.log(`${s.title}: ${s.chapters.length} bab, ${lv} level, ${n} soal`);
   grand += n; levelCount += lv;

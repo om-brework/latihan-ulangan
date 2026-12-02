@@ -6,6 +6,8 @@ import en from "./mapel/en.json" with { type: "json" };
 import devBi from "./pengembangan/bi.json" with { type: "json" };
 import devEn from "./pengembangan/en.json" with { type: "json" };
 import { MTK_DEV } from "./pengembangan/mtk.js";
+import sasPjok from "./ujian/sas-pjok.json" with { type: "json" };
+import sasEn from "./ujian/sas-en.json" with { type: "json" };
 import { SECTION_INFO, buildPool } from "./bank.js";
 import { pick, shuffle } from "../lib/random.js";
 
@@ -132,7 +134,15 @@ export const SPECIAL = withLevels({
   })),
 });
 
-export const ALL_SUBJECTS = [...SUBJECTS, SPECIAL];
+/* Paket latihan Sumatif Akhir Semester (SAS), disusun dari kisi-kisi sekolah. Bank soalnya ada di ./ujian/*.json */
+const EXAM_META = {
+  "sas-pjok": { icon: "🤸", c: "#FF7A59", cd: "#C4441F", blurb: "Berjalan, berlari, melompat, melempar, menangkap, keseimbangan, dan hidup sehat" },
+  "sas-en": { icon: "🎒", c: "#7C5CFF", cd: "#4B2FD1", blurb: "Salam, angka 1–10, perkenalan, benda di tas, warna, dan bentuk" },
+};
+const SAS = { mixSize: 25, mixTitle: "Simulasi SAS", mixText: "25 soal acak dari semua materi, seperti ulangan sungguhan." };
+export const EXAMS = [SPECIAL, ...[sasPjok, sasEn].map((x) => withLevels({ ...x, ...EXAM_META[x.id], ...SAS }))];
+
+export const ALL_SUBJECTS = [...SUBJECTS, ...EXAMS];
 
 export const levelKey = (subject, ch, n) => `#/${subject.id}/${ch.id}/level/${n}`;
 
@@ -177,7 +187,7 @@ export function drawLevel(ch, n) {
 /* Tantangan campuran: soal acak dari semua bab satu pelajaran */
 export function drawMixed(subject) {
   const all = subject.core.flatMap((ch) => ch.questions.map((q) => ({ ...q, g: q.g === undefined ? undefined : `${ch.id}:${q.g}` })));
-  return toSection({ id: `${subject.id}-mix`, label: "Tantangan campuran", short: "Campuran", icon: "🎲", c: subject.c, cd: subject.cd }, pick(all, MIXED_SIZE));
+  return toSection({ id: `${subject.id}-mix`, label: subject.mixTitle ?? "Tantangan campuran", short: "Campuran", icon: "🎲", c: subject.c, cd: subject.cd }, pick(all, subject.mixSize ?? MIXED_SIZE));
 }
 
 /* Terjemahkan alamat (#/pelajaran/bab/level/n) menjadi halaman yang ditampilkan */
@@ -192,7 +202,7 @@ export function resolveRoute(hash) {
   if (b === "semua") {
     return {
       page: "game", key: `#/${subject.id}/semua`, back: `#/${subject.id}`, subject,
-      eyebrow: subject.title, title: "Tantangan campuran", heading: "Tantangan campuran",
+      eyebrow: subject.title, title: subject.mixTitle ?? "Tantangan campuran", heading: subject.mixTitle ?? "Tantangan campuran",
       c: subject.c, cd: subject.cd, draw: () => drawMixed(subject),
     };
   }

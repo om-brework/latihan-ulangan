@@ -2,7 +2,7 @@
 
 Permainan belajar untuk anak kelas 1 SD. Anak memilih pelajaran dan bab, lalu menyelesaikan level satu per satu. Soal tampil satu per layar (carousel), langsung dinilai, dan tiap soal punya pembahasan langkah demi langkah.
 
-## Isi (2.540 soal dalam 254 level)
+## Isi (2.860 soal dalam 287 level)
 
 | Pelajaran | Bab | Level | Soal | File |
 |---|---|---|---|---|
@@ -19,6 +19,13 @@ Bank soal per bab disusun dari buku siswa Kurikulum Merdeka kelas I.
 - 13 unit mengikuti judul unit buku *My Next Words Grade 1*. Kosakata dan ungkapan tiap unit ada di `src/lessons/en-data.js`; daftar itu disusun dari judul unit dan Capaian Pembelajaran Fase A, belum dicocokkan dengan isi buku.
 - Sesuai Capaian Pembelajaran Fase A, fokusnya menyimak dan memirsa: semua soal pilihan ganda, tanpa mengetik atau mengeja.
 - Soal dengan field `say` adalah soal menyimak. Teksnya diucapkan dengan fitur baca-teks perangkat (`src/lib/speak.js`); di perangkat tanpa fitur itu, teksnya ditampilkan sebagai tulisan.
+
+## Paket SAS (Sumatif Akhir Semester)
+
+Disusun dari kisi-kisi sekolah, tampil di beranda bagian "Paket ulangan". Tiap paket punya level per materi dan "Simulasi SAS" (25 soal acak).
+
+- **SAS PJOK** (`src/data/ujian/sas-pjok.json`, 60 soal): 25 indikator kisi-kisi SAS I PJOK kelas 1 Fase A, 48 pilihan ganda dan 12 isian.
+- **SAS Bahasa Inggris** (`src/data/ujian/sas-en.json`, 60 soal): salam, angka 1–10, perkenalan, benda di tas, "I have …", warna, bentuk; 16 soal dengar.
 
 ## Pengembangan
 
