@@ -81,11 +81,13 @@ function withLevels(subject) {
     c: ch.c ?? PALETTE[i % PALETTE.length][0],
     cd: ch.cd ?? PALETTE[i % PALETTE.length][1],
     // Level biasa dulu, lalu level tantangan (kalau bab punya soal "challenge")
-    levels: ch.blocks ? ch.blocks.map((b) => b.questions) : [...makeLevels(ch.questions), ...makeLevels(ch.challenge ?? [])],
-    levelNames: ch.blocks ? ch.blocks.map((b) => b.name) : null,
+    // levelPlan: level berisi soal nomor tertentu, urut seperti lembar aslinya
+    levels: ch.levelPlan ? ch.levelPlan.map(([, from, to]) => ch.questions.slice(from - 1, to))
+      : ch.blocks ? ch.blocks.map((b) => b.questions) : [...makeLevels(ch.questions), ...makeLevels(ch.challenge ?? [])],
+    levelNames: ch.levelPlan ? ch.levelPlan.map(([name]) => name) : ch.blocks ? ch.blocks.map((b) => b.name) : null,
     // Level yang soalnya dibuat baru tiap kali dimainkan (misalnya penjumlahan bersusun)
     fresh: ch.blocks ? ch.blocks.map((b) => b.fresh ?? null) : null,
-    hardFrom: ch.blocks ? ch.blocks.length : makeLevels(ch.questions).length,
+    hardFrom: ch.levelPlan ? ch.levelPlan.length : ch.blocks ? ch.blocks.length : makeLevels(ch.questions).length,
     all: [...ch.questions, ...(ch.challenge ?? [])],
   }));
   return { ...subject, chapters, core: chapters.filter((ch) => !ch.dev), extra: chapters.filter((ch) => ch.dev), total: chapters.reduce((n, ch) => n + ch.all.length, 0) };
@@ -170,7 +172,7 @@ function toSection(base, list) {
     ...base,
     questions: list.map((src, i) => ({
       id: `${base.id}-${i + 1}`,
-      no: i + 1,
+      no: base.asli && src.no ? src.no : i + 1,
       sec: base.id,
       src,
       opts: src.o ? (src.keep ? src.o : shuffle(src.o)) : null,
@@ -181,7 +183,7 @@ function toSection(base, list) {
 /* Soal satu level, urutannya diacak tiap kali dimainkan. Level dengan generator mendapat soal baru tiap kali. */
 export function drawLevel(ch, n) {
   const make = ch.fresh?.[n - 1];
-  return toSection({ id: `${ch.id}-L${n}`, label: `${ch.title} · Level ${n}`, short: `Level ${n}`, icon: ch.icon, c: ch.c, cd: ch.cd, marks: ch.marks }, make ? make() : shuffle(ch.levels[n - 1]));
+  return toSection({ id: `${ch.id}-L${n}`, label: `${ch.title} · Level ${n}`, short: `Level ${n}`, icon: ch.icon, c: ch.c, cd: ch.cd, marks: ch.marks, asli: ch.asli }, make ? make() : ch.asli ? ch.levels[n - 1] : shuffle(ch.levels[n - 1]));
 }
 
 /* Tantangan campuran: soal acak dari semua bab satu pelajaran */

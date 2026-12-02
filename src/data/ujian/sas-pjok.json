@@ -3,6 +3,352 @@
   "title": "SAS PJOK",
   "chapters": [
     {
+      "id": "pjok-asli",
+      "title": "Lembar Soal SAS I PJOK",
+      "short": "Lembar soal",
+      "hint": "Soal asli dari lembar SAS I PJOK sekolah, lengkap dengan gambarnya.",
+      "icon": "📄",
+      "asli": true,
+      "levelPlan": [
+        [
+          "Pilihan ganda 1–10",
+          1,
+          10
+        ],
+        [
+          "Pilihan ganda 11–20",
+          11,
+          20
+        ],
+        [
+          "Isian singkat 21–25",
+          21,
+          25
+        ],
+        [
+          "Lembar lengkap 1–25",
+          1,
+          25
+        ]
+      ],
+      "questions": [
+        {
+          "no": 1,
+          "img": "/sas-pjok/q1.png",
+          "t": "Budi berjalan dari depan kelas menuju ke papan tulis. Gerakan berjalan membuat posisi tubuh Budi menjadi ....",
+          "o": [
+            "diam di tempat",
+            "berpindah tempat",
+            "berputar di tempat"
+          ],
+          "a": "berpindah tempat",
+          "keep": true,
+          "e": "Saat berjalan, Budi pindah dari depan kelas ke papan tulis. Jadi tubuhnya berpindah tempat."
+        },
+        {
+          "no": 2,
+          "img": "/sas-pjok/q2.png",
+          "t": "Saat melakukan aktivitas berjalan, gerakan kedua kaki yang benar adalah dilangkahkan secara ....",
+          "o": [
+            "bergantian kiri dan kanan",
+            "melompat bersama-sama",
+            "diseret di atas lantai"
+          ],
+          "a": "bergantian kiri dan kanan",
+          "keep": true,
+          "e": "Saat berjalan, kaki melangkah satu per satu: kiri, kanan, kiri, kanan. Itu disebut bergantian."
+        },
+        {
+          "no": 3,
+          "img": "/sas-pjok/q3.png",
+          "t": "Anggota tubuh utama yang kita gunakan untuk melangkah saat berjalan adalah ....",
+          "o": [
+            "kepala",
+            "tangan",
+            "kaki"
+          ],
+          "a": "kaki",
+          "keep": true,
+          "e": "Kita melangkah memakai kaki. Kepala dan tangan tidak dipakai untuk melangkah."
+        },
+        {
+          "no": 4,
+          "img": "/sas-pjok/q4.png",
+          "t": "Saat berjalan bersama teman-teman menuju ke lapangan olahraga, sikap kita sebaiknya ....",
+          "o": [
+            "berbaris dengan tertib dan rapi",
+            "saling mendorong teman di depan",
+            "berlari sambil berteriak keras"
+          ],
+          "a": "berbaris dengan tertib dan rapi",
+          "keep": true,
+          "e": "Berbaris tertib dan rapi membuat semua aman. Mendorong dan berteriak bisa membuat teman jatuh."
+        },
+        {
+          "no": 5,
+          "img": "/sas-pjok/q5.png",
+          "t": "Siti bermain lempar tangkap bola di halaman sekolah. Anggota tubuh yang digunakan Siti untuk melempar bola adalah ....",
+          "o": [
+            "kaki",
+            "tangan",
+            "lutut"
+          ],
+          "a": "tangan",
+          "keep": true,
+          "e": "Bola dilempar dengan tangan. Kalau memakai kaki, namanya menendang."
+        },
+        {
+          "no": 6,
+          "img": "/sas-pjok/q6.png",
+          "t": "Agar bola tidak terlepas saat akan ditangkap, arah pandangan mata kita harus tertuju ke ....",
+          "o": [
+            "arah datangnya bola",
+            "bawah tanah",
+            "samping kiri"
+          ],
+          "a": "arah datangnya bola",
+          "keep": true,
+          "e": "Mata harus melihat bola yang datang. Kalau melihat ke tempat lain, bola bisa terlepas."
+        },
+        {
+          "no": 7,
+          "img": "/sas-pjok/q7.png",
+          "t": "Saat menangkap bola besar yang dilempar teman, sebaiknya kita menggunakan ....",
+          "o": [
+            "satu jari saja",
+            "kedua tangan",
+            "kedua siku"
+          ],
+          "a": "kedua tangan",
+          "keep": true,
+          "e": "Bola besar ditangkap dengan kedua tangan supaya kuat dan tidak jatuh."
+        },
+        {
+          "no": 8,
+          "img": "/sas-pjok/q8.png",
+          "t": "Sebelum melempar bola kepada teman, arah pandangan mata kita harus mengarah ke ....",
+          "o": [
+            "langit di atas",
+            "belakang punggung",
+            "teman yang akan menerima bola"
+          ],
+          "a": "teman yang akan menerima bola",
+          "keep": true,
+          "e": "Lihat teman yang akan menerima bola, supaya lemparan kita tepat sampai kepadanya."
+        },
+        {
+          "no": 9,
+          "img": "/sas-pjok/q9.png",
+          "t": "Sikap tubuh yang benar saat melakukan gerakan berjalan adalah badan berdiri ....",
+          "o": [
+            "tegak",
+            "membungkuk ke depan",
+            "miring ke samping"
+          ],
+          "a": "tegak",
+          "keep": true,
+          "e": "Saat berjalan, badan tegak dan pandangan ke depan. Membungkuk atau miring bisa membuat jatuh."
+        },
+        {
+          "no": 10,
+          "img": "/sas-pjok/q10.png",
+          "t": "Dayu berlatih berdiri dengan satu kaki di tempat seperti gambar di samping. Gerakan tersebut merupakan contoh gerak ....",
+          "o": [
+            "berpindah tempat",
+            "bertumpu",
+            "berguling"
+          ],
+          "a": "bertumpu",
+          "keep": true,
+          "e": "Dayu berdiri di satu kaki tanpa pindah tempat. Kakinya menjadi tumpuan, jadi itu gerak bertumpu."
+        },
+        {
+          "no": 11,
+          "img": "/sas-pjok/q11.png",
+          "t": "Agar tubuh tidak mudah jatuh saat bertumpu dengan satu kaki, unsur yang harus kita jaga adalah ....",
+          "o": [
+            "kecepatan",
+            "kekuatan",
+            "keseimbangan"
+          ],
+          "a": "keseimbangan",
+          "keep": true,
+          "e": "Berdiri di satu kaki butuh keseimbangan, supaya tubuh tidak miring lalu jatuh."
+        },
+        {
+          "no": 12,
+          "img": "/sas-pjok/q12.png",
+          "t": "Jika dibandingkan dengan gerakan berjalan, gerakan berlari memiliki kecepatan yang ....",
+          "o": [
+            "lebih cepat",
+            "lebih lambat",
+            "sama pelannya"
+          ],
+          "a": "lebih cepat",
+          "keep": true,
+          "e": "Berlari lebih cepat daripada berjalan. Panah merah yang panjang di gambar menunjukkan lari."
+        },
+        {
+          "no": 13,
+          "img": "/sas-pjok/q13.png",
+          "t": "Saat berlari, gerakan kedua tangan yang benar adalah ditekuk sedikit di siku dan ....",
+          "o": [
+            "diayunkan secara bergantian",
+            "dimasukkan ke dalam saku",
+            "diangkat lurus ke atas"
+          ],
+          "a": "diayunkan secara bergantian",
+          "keep": true,
+          "e": "Saat berlari, tangan ditekuk lalu diayun maju mundur bergantian supaya lari kita seimbang."
+        },
+        {
+          "no": 14,
+          "img": "/sas-pjok/q14.png",
+          "t": "Sebelum melakukan kegiatan berlari agar otot tidak kram atau cedera, kita harus melakukan ....",
+          "o": [
+            "makan yang banyak",
+            "pemanasan",
+            "tidur sebentar"
+          ],
+          "a": "pemanasan",
+          "keep": true,
+          "e": "Pemanasan menyiapkan otot sebelum olahraga, supaya tidak kram atau cedera."
+        },
+        {
+          "no": 15,
+          "img": "/sas-pjok/q15.png",
+          "t": "Arah pandangan mata yang benar saat berjalan agar tidak menabrak benda di depan adalah lurus ke ....",
+          "o": [
+            "depan",
+            "bawah sepatu",
+            "atas awan"
+          ],
+          "a": "depan",
+          "keep": true,
+          "e": "Mata melihat lurus ke depan supaya kita tahu ada benda di depan dan tidak menabraknya."
+        },
+        {
+          "no": 16,
+          "img": "/sas-pjok/q16.png",
+          "t": "Gerakan tubuh yang ditandai dengan adanya perpindahan tempat disebut gerak ....",
+          "o": [
+            "nonlokomotor",
+            "lokomotor",
+            "manipulatif"
+          ],
+          "a": "lokomotor",
+          "keep": true,
+          "e": "Gerak yang membuat kita pindah tempat, seperti berjalan dan berlari, disebut gerak lokomotor."
+        },
+        {
+          "no": 17,
+          "img": "/sas-pjok/q17.png",
+          "t": "Ketika bermain olahraga bersama teman, sikap sportif yang baik adalah ....",
+          "o": [
+            "marah jika kalah bermain",
+            "bermain jujur dan rukun dengan teman",
+            "berbuat curang agar menang"
+          ],
+          "a": "bermain jujur dan rukun dengan teman",
+          "keep": true,
+          "e": "Sportif artinya bermain jujur, tidak curang, dan tetap rukun walaupun kalah."
+        },
+        {
+          "no": 18,
+          "img": "/sas-pjok/q18.png",
+          "t": "Anggota tubuh yang digunakan sebagai tumpuan untuk menolak saat melakukan gerakan melompat adalah ....",
+          "o": [
+            "kaki",
+            "tangan",
+            "bahu"
+          ],
+          "a": "kaki",
+          "keep": true,
+          "e": "Saat melompat, kaki menekan tanah lalu mendorong tubuh ke atas. Jadi tumpuannya kaki."
+        },
+        {
+          "no": 19,
+          "img": "/sas-pjok/q19.png",
+          "t": "Setelah melakukan aktivitas olahraga seperti berlari dan melompat, tubuh kita akan mengeluarkan ....",
+          "o": [
+            "air mata",
+            "keringat",
+            "asap"
+          ],
+          "a": "keringat",
+          "keep": true,
+          "e": "Setelah olahraga badan terasa panas, lalu kulit mengeluarkan keringat."
+        },
+        {
+          "no": 20,
+          "img": "/sas-pjok/q20.png",
+          "t": "Kebiasaan baik yang harus kita lakukan setiap hari untuk menjaga kesehatan tubuh adalah ....",
+          "o": [
+            "jajan sembarangan dan tidur larut malam",
+            "rajin berolahraga dan makan makanan bergizi",
+            "bermain gawai sepanjang hari tanpa istirahat"
+          ],
+          "a": "rajin berolahraga dan makan makanan bergizi",
+          "keep": true,
+          "e": "Rajin berolahraga dan makan makanan bergizi membuat tubuh sehat dan kuat."
+        },
+        {
+          "no": 21,
+          "img": "/sas-pjok/q21.png",
+          "t": "Aktivitas berjalan dan berlari membuat tubuh berpindah tempat, sehingga disebut gerak ....",
+          "a": "lokomotor",
+          "wide": true,
+          "e": "Gerak yang membuat tubuh berpindah tempat disebut gerak lokomotor."
+        },
+        {
+          "no": 22,
+          "img": "/sas-pjok/q22.png",
+          "t": "Sebelum memulai kegiatan berolahraga, sebaiknya kita melakukan gerakan ....",
+          "a": "pemanasan",
+          "wide": true,
+          "e": "Sebelum olahraga kita melakukan pemanasan supaya otot siap dan tidak cedera.",
+          "alt": [
+            "peregangan"
+          ]
+        },
+        {
+          "no": 23,
+          "img": "/sas-pjok/q23.png",
+          "t": "Anggota tubuh yang digunakan untuk melempar bola ke dalam keranjang adalah ....",
+          "a": "tangan",
+          "wide": true,
+          "e": "Bola dilempar ke keranjang dengan tangan.",
+          "alt": [
+            "lengan"
+          ]
+        },
+        {
+          "no": 24,
+          "img": "/sas-pjok/q24.png",
+          "t": "Setelah selesai berolahraga dan merasa haus, minuman sehat yang paling baik kita konsumsi adalah ....",
+          "a": "airputih",
+          "wide": true,
+          "e": "Air putih paling baik untuk mengganti cairan tubuh yang keluar lewat keringat.",
+          "show": "air putih",
+          "alt": [
+            "air",
+            "airmineral"
+          ]
+        },
+        {
+          "no": 25,
+          "img": "/sas-pjok/q25.png",
+          "t": "Agar tubuh kita tetap sehat, bugar, dan kuat, kegiatan yang harus kita lakukan secara teratur adalah ....",
+          "a": "olahraga",
+          "wide": true,
+          "e": "Olahraga secara teratur membuat tubuh sehat, bugar, dan kuat.",
+          "alt": [
+            "berolahraga"
+          ]
+        }
+      ]
+    },
+    {
       "id": "pjok-a",
       "title": "Berjalan, Berlari, dan Melompat",
       "hint": "Cara berjalan, berlari, dan melompat yang benar.",

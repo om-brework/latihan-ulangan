@@ -21,7 +21,7 @@ export function buildAttempt({ key, eyebrow, title }, sections, answers, at = Da
         post: clip(q.src.post, 60),
         say: clip(q.src.say, 80),
         given: clip(given, 60),
-        a: clip(q.src.a, 60),
+        a: clip(q.src.show ?? q.src.a, 60),
       });
     }
     return { label: s.label, short: s.short, right: ok, total: s.questions.length };

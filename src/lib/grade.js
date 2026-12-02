@@ -11,4 +11,10 @@ export function answerValue(q, raw) {
   return v === "" ? null : v;
 }
 
-export const isCorrect = (q, raw) => answerValue(q, raw) === q.src.a;
+export function isCorrect(q, raw) {
+  const v = answerValue(q, raw);
+  return v === q.src.a || (!q.opts && v !== null && (q.src.alt ?? []).includes(v));
+}
+
+/* Kunci jawaban untuk ditampilkan (isian boleh punya tulisan tampilan, mis. "air putih") */
+export const shownAnswer = (q) => q.src.show ?? q.src.a;

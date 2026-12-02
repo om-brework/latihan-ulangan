@@ -53,10 +53,14 @@ for (const s of ALL_SUBJECTS) {
   let n = 0, lv = 0;
   for (const ch of s.chapters) {
     const flat = ch.levels.flat();
-    if (flat.length !== ch.all.length || new Set(flat).size !== flat.length) errors.push(`${s.id}/${ch.id}: soal hilang atau ganda saat dibagi level`);
+    // Lembar soal asli (levelPlan): level boleh berulang, asal semua nomor soal tercakup dan urutannya tetap
+    if (ch.levelPlan) {
+      if (new Set(flat).size !== ch.all.length) errors.push(`${s.id}/${ch.id}: ada soal lembar asli yang tidak masuk level`);
+      ch.levels.forEach((list, i) => list.forEach((q, k) => { if (q.no !== ch.levelPlan[i][1] + k) errors.push(`${s.id}/${ch.id} level ${i + 1}: urutan nomor soal berubah`); }));
+    } else if (flat.length !== ch.all.length || new Set(flat).size !== flat.length) errors.push(`${s.id}/${ch.id}: soal hilang atau ganda saat dibagi level`);
     ch.levels.forEach((list, i) => {
       const where = `${s.id}/${ch.id} level ${i + 1}`;
-      if (list.length < LEVEL_SIZE / 2 || list.length > LEVEL_SIZE * 1.5) errors.push(`${where}: berisi ${list.length} soal`);
+      if (!ch.levelPlan && (list.length < LEVEL_SIZE / 2 || list.length > LEVEL_SIZE * 1.5)) errors.push(`${where}: berisi ${list.length} soal`);
       // Soal sekelompok hanya boleh bertemu kalau kelompoknya lebih besar daripada jumlah level
       for (const g of new Set(list.map((q) => q.g).filter((g) => g !== undefined))) {
         const here = list.filter((q) => q.g === g).length;

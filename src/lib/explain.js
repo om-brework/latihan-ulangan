@@ -100,5 +100,5 @@ export function explainKind(q) {
 
 /* Kalimat penutup: penjelasan dari bank soal, atau aturan umum jenis soalnya */
 export function closingText(q, info) {
-  return q.src.e ?? info.rule ?? `Jawaban yang benar adalah ${q.src.a}.`;
+  return q.src.e ?? info.rule ?? `Jawaban yang benar adalah ${q.src.show ?? q.src.a}.`;
 }

@@ -250,7 +250,7 @@ function ChoiceDemo({ q }) {
 }
 
 function FillDemo({ q }) {
-  const a = String(q.src.a);
+  const a = String(q.src.show ?? q.src.a);
   const [n, setN] = useState(0);
   return (
     <div className="stage">
@@ -332,7 +332,7 @@ export default function Explain({ q, onClose }) {
         {step === 1 && <Demo q={q} info={info} />}
         {step === 2 && (
           <div className="stage">
-            <div className="pile answer-big pop"><b>{src.a}</b>{src.say && <Listen text={src.say} />}</div>
+            <div className="pile answer-big pop"><b>{src.show ?? src.a}</b>{src.say && <Listen text={src.say} />}</div>
             <Say>{closingText(q, info)}</Say>
           </div>
         )}

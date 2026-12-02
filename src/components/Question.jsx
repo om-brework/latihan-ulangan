@@ -1,4 +1,4 @@
-import { isCorrect } from "../lib/grade.js";
+import { isCorrect, shownAnswer } from "../lib/grade.js";
 import { canSpeak, speak } from "../lib/speak.js";
 import { ColumnInput } from "./Column.jsx";
 
@@ -14,7 +14,7 @@ export function Listen({ text, big = false }) {
 
 const isPicture = (o) => !/[a-z0-9]/i.test(o.replace(/[\u{1F1E6}-\u{1F1FF}]|️|⃣/gu, "").replace(/[0-9#*]/g, ""));
 
-export default function Question({ q, marks, value, checked, onChange }) {
+export default function Question({ q, marks, asli, value, checked, onChange }) {
   const { src } = q;
   const ok = checked && isCorrect(q, value);
   const pictures = Boolean(q.opts) && q.opts.every(isPicture);
@@ -30,6 +30,8 @@ export default function Question({ q, marks, value, checked, onChange }) {
           {src.c && src.c.split(" | ").map((line) => <span className="clue" key={line}>{line}</span>)}
         </span>
       </div>
+
+      {src.img && <img className="q-img" src={src.img} alt={`Gambar soal nomor ${q.no}`} draggable="false" />}
 
       {src.say && <Listen text={src.say} big />}
 
@@ -50,7 +52,7 @@ export default function Question({ q, marks, value, checked, onChange }) {
                   onChange={() => onChange(o)}
                   aria-label={marks ? (o === "?" ? "tanda tanya" : "tanda seru") : undefined}
                 />
-                <span>{o}</span>
+                <span>{asli && <b className="abc">{"abcd"[k]}.</b>}{o}</span>
               </label>
             );
           })}
@@ -79,7 +81,7 @@ export default function Question({ q, marks, value, checked, onChange }) {
 
       {checked && (
         <p className={`fb ${ok ? "right" : "wrong"}`}>
-          {ok ? "✓ Benar" : `✗ Jawaban yang benar: ${src.a}`}
+          {ok ? "✓ Benar" : `✗ Jawaban yang benar: ${shownAnswer(q)}`}
         </p>
       )}
     </li>

@@ -1,6 +1,6 @@
 /* Satu level sebagai permainan: soal tampil satu per satu (carousel), langsung dinilai, lalu bintang di akhir. */
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { answerValue, isCorrect } from "../lib/grade.js";
+import { answerValue, isCorrect, shownAnswer } from "../lib/grade.js";
 import { PASS_SCORE, levelStars } from "../data/catalog.js";
 import { buildAttempt } from "../lib/progress.js";
 import { useSession } from "../lib/session.jsx";
@@ -179,6 +179,7 @@ export default function Game({ route }) {
                 <Question
                   q={x}
                   marks={sec.marks}
+                  asli={sec.asli}
                   value={answers[x.id]}
                   checked={Boolean(checked[x.id])}
                   onChange={(v) => !checked[x.id] && setAnswers((a) => ({ ...a, [x.id]: v }))}
@@ -201,7 +202,7 @@ export default function Game({ route }) {
         <p className="verdict" aria-live="polite">
           {!isChecked ? (hasAnswer ? "Sudah yakin? Tekan Periksa." : "Pilih atau tulis jawabanmu.")
             : ok ? <>{CHEERS[idx % CHEERS.length]}{streak >= 3 && burst?.id === q.id ? ` ${streak} benar berturut-turut! 🔥` : ""}<span className="why">{closingText(q, explainKind(q))}</span></>
-            : <>Belum tepat{answered === null ? "" : `, jawabanmu: ${answered}`}. Yang benar: <b>{q.src.a}</b></>}
+            : <>Belum tepat{answered === null ? "" : `, jawabanmu: ${answered}`}. Yang benar: <b>{shownAnswer(q)}</b></>}
         </p>
         <div className="btns">
           <button type="button" className="ghost nav" onClick={goPrev} disabled={idx === 0} aria-label="Soal sebelumnya">←</button>
